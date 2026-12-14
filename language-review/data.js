@@ -39887,6 +39887,5712 @@ window.LR_DATA = {
      ]
     }
    ]
+  },
+  {
+   "id": "en10",
+   "lang": "en",
+   "langName": "英語",
+   "title": "第10回 チャンク英会話30",
+   "scene": "チャンク英会話",
+   "delivered": "2026-12-10",
+   "audio": null,
+   "lines": [
+    {
+     "sp": "Ren",
+     "text": "kind of",
+     "ja": "ちょっと・なんとなく"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm kind of hungry.",
+     "ja": "ちょっとお腹すいた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It's kind of cold in here.",
+     "ja": "ここ、なんだか寒いね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I kind of like him.",
+     "ja": "彼のこと、ちょっといいなと思ってる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The movie was kind of boring.",
+     "ja": "その映画、ちょっと退屈だった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm kind of busy at the moment.",
+     "ja": "いまちょっと手がはなせないんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It's kind of hard to explain.",
+     "ja": "ちょっと説明しにくいな。"
+    },
+    {
+     "sp": "Mio",
+     "text": "hold on",
+     "ja": "ちょっと待って"
+    },
+    {
+     "sp": "Ren",
+     "text": "Hold on a second, someone's at the door.",
+     "ja": "ちょっと待って、誰か来たみたい。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Hold on, I'll get my bag.",
+     "ja": "待って、かばん取ってくる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can you hold on for a minute?",
+     "ja": "少し待ってもらえる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Hold on, that's not right.",
+     "ja": "待って、それはちがうよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Hold on tight.",
+     "ja": "しっかりつかまって。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Please hold on. I'll transfer your call.",
+     "ja": "そのままお待ちください。おつなぎします。"
+    },
+    {
+     "sp": "Ren",
+     "text": "no way",
+     "ja": "まさか・ありえない"
+    },
+    {
+     "sp": "Mio",
+     "text": "No way! Is that true?",
+     "ja": "まさか！本当？"
+    },
+    {
+     "sp": "Ren",
+     "text": "There's no way I can finish this today.",
+     "ja": "今日中にこれを終わらせるなんて無理。"
+    },
+    {
+     "sp": "Mio",
+     "text": "No way, that's too expensive.",
+     "ja": "ありえない、高すぎる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "No way! You won?",
+     "ja": "うそ！勝ったの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's no way he forgot.",
+     "ja": "彼が忘れるはずがない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "No way. I'm not going out in this rain.",
+     "ja": "絶対いや。この雨の中、出かけないよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "go ahead",
+     "ja": "どうぞ・先にやって"
+    },
+    {
+     "sp": "Ren",
+     "text": "Go ahead, I'll wait here.",
+     "ja": "どうぞ、ここで待ってるね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, go ahead and use it.",
+     "ja": "いいよ、どうぞ使って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Go ahead and eat without me.",
+     "ja": "先に食べてて。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Please go ahead. I'm not in a hurry.",
+     "ja": "お先にどうぞ。急いでいないので。"
+    },
+    {
+     "sp": "Ren",
+     "text": "You go ahead. I'll catch up.",
+     "ja": "先に行って。あとで追いつくから。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Go ahead, ask me anything.",
+     "ja": "どうぞ、なんでも聞いて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "make sense",
+     "ja": "筋が通る・わかる"
+    },
+    {
+     "sp": "Mio",
+     "text": "Oh, that makes sense now.",
+     "ja": "ああ、それでわかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Does that make sense to you?",
+     "ja": "この説明で、わかる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It doesn't make sense to me.",
+     "ja": "私には意味がわからない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It makes sense to leave early.",
+     "ja": "早めに出るのは理にかなってる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "His story didn't make sense.",
+     "ja": "彼の話はつじつまが合わなかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Now it all makes sense.",
+     "ja": "これで全部わかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "to be honest",
+     "ja": "正直に言うと"
+    },
+    {
+     "sp": "Ren",
+     "text": "To be honest, I don't like it.",
+     "ja": "正直に言うと、好きじゃない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "To be honest, I forgot.",
+     "ja": "正直、忘れてた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm a little tired, to be honest.",
+     "ja": "正直、ちょっと疲れてる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "To be honest, I was nervous.",
+     "ja": "正直、緊張してた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "To be honest, I didn't understand.",
+     "ja": "正直、わからなかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "To be honest, I want to stay home today.",
+     "ja": "正直、今日は家にいたい。"
+    },
+    {
+     "sp": "Ren",
+     "text": "at all",
+     "ja": "まったく〜ない"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm not tired at all.",
+     "ja": "全然疲れてないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I didn't sleep at all on the plane.",
+     "ja": "飛行機で全然眠れなかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's not expensive at all.",
+     "ja": "全然高くないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I don't understand it at all.",
+     "ja": "まったくわからない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Not at all. I'm happy to help.",
+     "ja": "とんでもない。喜んで手伝うよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "He didn't say anything at all.",
+     "ja": "彼は何ひとつ言わなかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "pretty much",
+     "ja": "だいたい・ほとんど"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm pretty much ready.",
+     "ja": "だいたい準備できた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm pretty much done.",
+     "ja": "ほとんど終わったよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It's pretty much the same.",
+     "ja": "ほとんど同じだよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's pretty much it.",
+     "ja": "だいたいそんな感じ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I pretty much agree.",
+     "ja": "だいたい賛成。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I eat pretty much the same thing every day.",
+     "ja": "毎日ほとんど同じものを食べてる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "look like",
+     "ja": "〜みたい・〜に似ている"
+    },
+    {
+     "sp": "Mio",
+     "text": "It looks like rain.",
+     "ja": "雨が降りそう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "You look like your mother.",
+     "ja": "お母さんに似てるね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "What does he look like?",
+     "ja": "彼ってどんな見た目？"
+    },
+    {
+     "sp": "Ren",
+     "text": "It looks like we're late.",
+     "ja": "遅れたみたいだね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That looks like fun.",
+     "ja": "楽しそう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It looks like a cat, but it's a dog.",
+     "ja": "猫みたいだけど、犬なんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "that's why",
+     "ja": "だから〜なんだ"
+    },
+    {
+     "sp": "Ren",
+     "text": "That's why I called you.",
+     "ja": "だから電話したの。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I was sick. That's why I didn't come.",
+     "ja": "具合が悪かったの。だから来なかったんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "That's why I love this place.",
+     "ja": "だからこの場所が好きなんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It was raining. That's why I took a taxi.",
+     "ja": "雨が降ってた。だからタクシーに乗ったの。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Oh, that's why she was angry.",
+     "ja": "ああ、だから彼女は怒ってたのか。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's why we need to start early.",
+     "ja": "だから早く始めなきゃいけないんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "as soon as",
+     "ja": "〜したらすぐ"
+    },
+    {
+     "sp": "Mio",
+     "text": "Call me as soon as you get there.",
+     "ja": "着いたらすぐ電話して。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'll start as soon as I get home.",
+     "ja": "家に着いたらすぐ始めるね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "As soon as I saw her, I knew.",
+     "ja": "彼女を見た瞬間にわかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I fell asleep as soon as I lay down.",
+     "ja": "横になったらすぐ寝ちゃった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Please reply as soon as possible.",
+     "ja": "できるだけ早く返事をください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The phone rang as soon as I sat down.",
+     "ja": "座ったとたんに電話が鳴った。"
+    },
+    {
+     "sp": "Mio",
+     "text": "in case",
+     "ja": "〜するといけないから・念のため"
+    },
+    {
+     "sp": "Ren",
+     "text": "Take an umbrella just in case.",
+     "ja": "念のため傘を持っていって。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll write it down in case I forget.",
+     "ja": "忘れるといけないから書いておくね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Here's my number in case you need it.",
+     "ja": "必要なときのために、私の番号を渡しておくね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Bring a jacket in case it gets cold.",
+     "ja": "寒くなるといけないから上着を持っていって。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I always carry snacks just in case.",
+     "ja": "念のため、いつもおやつを持ち歩いてる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's leave early in case there's traffic.",
+     "ja": "渋滞があるといけないから早めに出よう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "as long as",
+     "ja": "〜さえすれば・〜する限り"
+    },
+    {
+     "sp": "Mio",
+     "text": "You can stay as long as you like.",
+     "ja": "好きなだけいていいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It's fine as long as you're happy.",
+     "ja": "あなたが幸せなら、それでいいよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "As long as we leave by eight, we'll be okay.",
+     "ja": "8時までに出れば大丈夫。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I don't mind the rain as long as I have an umbrella.",
+     "ja": "傘さえあれば、雨は気にならない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "As long as you try your best, that's enough.",
+     "ja": "ベストをつくせば、それで十分だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "You can borrow it as long as you bring it back.",
+     "ja": "返してくれるなら、借りていいよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "no matter what",
+     "ja": "何があっても"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'll be there no matter what.",
+     "ja": "何があっても行くよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "No matter what happens, don't give up.",
+     "ja": "何があってもあきらめないで。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm on your side no matter what.",
+     "ja": "何があってもあなたの味方だよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "No matter what I do, he's never happy.",
+     "ja": "私が何をしても、彼は満足しない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "No matter what you say, I'm going.",
+     "ja": "あなたが何と言っても、私は行く。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Keep going no matter what.",
+     "ja": "何があっても続けて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "as far as",
+     "ja": "〜の限りでは"
+    },
+    {
+     "sp": "Mio",
+     "text": "As far as I know, he's not coming.",
+     "ja": "私の知る限り、彼は来ないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "As far as I remember, it was Tuesday.",
+     "ja": "私の覚えている限り、火曜日だった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "As far as I can see, everything is fine.",
+     "ja": "見たところ、全部大丈夫だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "As far as I'm concerned, it's okay.",
+     "ja": "私としては、それで大丈夫。"
+    },
+    {
+     "sp": "Mio",
+     "text": "As far as I know, the store is closed today.",
+     "ja": "私の知る限り、そのお店は今日休みだよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "As far as I can tell, she's happy.",
+     "ja": "見たところ、彼女は幸せそうだよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "at least",
+     "ja": "少なくとも・せめて"
+    },
+    {
+     "sp": "Ren",
+     "text": "It takes at least an hour.",
+     "ja": "少なくとも1時間はかかる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "At least it didn't rain.",
+     "ja": "少なくとも雨は降らなかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "You should at least say sorry.",
+     "ja": "せめて謝るべきだよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I walk at least thirty minutes a day.",
+     "ja": "1日に少なくとも30分は歩く。"
+    },
+    {
+     "sp": "Ren",
+     "text": "At least try it once.",
+     "ja": "せめて1回やってみて。"
+    },
+    {
+     "sp": "Mio",
+     "text": "There were at least fifty people there.",
+     "ja": "少なくとも50人はいた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "so far",
+     "ja": "今のところ"
+    },
+    {
+     "sp": "Mio",
+     "text": "Everything is going well so far.",
+     "ja": "今のところ全部うまくいってる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How's your new job so far?",
+     "ja": "新しい仕事、ここまでどう？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I've read half the book so far.",
+     "ja": "今のところ本の半分まで読んだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "So far, nobody has called.",
+     "ja": "今のところ誰からも電話はない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's been a good year so far.",
+     "ja": "今年はここまでいい年だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I like it so far.",
+     "ja": "今のところ気に入ってる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "for now",
+     "ja": "とりあえず・今のところ"
+    },
+    {
+     "sp": "Ren",
+     "text": "That's all I can say for now.",
+     "ja": "いま言えるのはそれだけ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's stop here for now and eat lunch.",
+     "ja": "とりあえずここまでにして、お昼にしよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm staying with my sister for now.",
+     "ja": "いまはとりあえず姉の家にいるの。"
+    },
+    {
+     "sp": "Mio",
+     "text": "This will do for now.",
+     "ja": "とりあえずこれで大丈夫。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Goodbye for now.",
+     "ja": "じゃあ、またね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Just leave it there for now.",
+     "ja": "とりあえずそこに置いておいて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "at first",
+     "ja": "最初は"
+    },
+    {
+     "sp": "Mio",
+     "text": "At first, I didn't like it.",
+     "ja": "最初は好きじゃなかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It was hard at first.",
+     "ja": "最初は大変だった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "At first, I thought he was joking.",
+     "ja": "最初、彼が冗談を言ってるのかと思った。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I was nervous at first.",
+     "ja": "最初は緊張してた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "At first, nobody believed me.",
+     "ja": "最初は誰も信じてくれなかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It looks difficult at first, but it's easy.",
+     "ja": "最初はむずかしそうに見えるけど、簡単だよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "in the meantime",
+     "ja": "そのあいだに・それまで"
+    },
+    {
+     "sp": "Ren",
+     "text": "Dinner will be ready soon. In the meantime, take a bath.",
+     "ja": "もうすぐごはんできるよ。そのあいだにお風呂に入って。"
+    },
+    {
+     "sp": "Mio",
+     "text": "In the meantime, let's have some tea.",
+     "ja": "それまでのあいだ、お茶でも飲もう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The doctor will see you soon. In the meantime, please fill out this form.",
+     "ja": "もうすぐ診察です。そのあいだにこの用紙に記入してください。"
+    },
+    {
+     "sp": "Mio",
+     "text": "In the meantime, get some rest.",
+     "ja": "それまで少し休んでて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "In the meantime, I'll clean the kitchen.",
+     "ja": "そのあいだに台所を片づけておくね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The bus is late. In the meantime, I'll buy a coffee.",
+     "ja": "バスが遅れてる。そのあいだにコーヒーを買ってくるね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "end up ~ing",
+     "ja": "結局〜する"
+    },
+    {
+     "sp": "Mio",
+     "text": "I ended up staying home.",
+     "ja": "結局、家にいた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We ended up eating at home.",
+     "ja": "結局、家で食べることになった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I always end up buying too much.",
+     "ja": "いつも結局買いすぎちゃう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "He ended up missing the train.",
+     "ja": "彼は結局電車に乗り遅れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I ended up sleeping all day.",
+     "ja": "結局一日じゅう寝てた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We ended up talking until midnight.",
+     "ja": "結局、夜中までしゃべってた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "figure out",
+     "ja": "わかる・解決する"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't figure out this app.",
+     "ja": "このアプリ、使い方がわからない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "We'll figure it out.",
+     "ja": "きっと解決できるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I finally figured out the answer.",
+     "ja": "やっと答えがわかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can you help me figure this out?",
+     "ja": "これ、一緒に考えてくれる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm trying to figure out what to cook.",
+     "ja": "何を作ろうか考えてるところ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Did you figure it out?",
+     "ja": "それ、解決できた？"
+    },
+    {
+     "sp": "Ren",
+     "text": "get used to",
+     "ja": "〜に慣れる"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm getting used to my new job.",
+     "ja": "新しい仕事に慣れてきた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Don't worry, you'll get used to it soon.",
+     "ja": "大丈夫、すぐ慣れるよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I can't get used to the cold.",
+     "ja": "寒さに慣れない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It took me a month to get used to the city.",
+     "ja": "その町に慣れるのに1か月かかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm still getting used to this phone.",
+     "ja": "このスマホにまだ慣れてない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Have you gotten used to living alone?",
+     "ja": "一人暮らしには慣れた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "keep ~ing",
+     "ja": "〜し続ける"
+    },
+    {
+     "sp": "Ren",
+     "text": "Keep going. You're almost there.",
+     "ja": "その調子。もう少しだよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I kept watching videos all night.",
+     "ja": "一晩じゅう動画を見続けちゃった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It kept raining all day.",
+     "ja": "一日じゅう雨が降り続いた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Keep trying.",
+     "ja": "あきらめずに続けて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My phone keeps turning off.",
+     "ja": "スマホが何度も勝手に切れる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "He keeps asking me the same question.",
+     "ja": "彼は何度も同じことを聞いてくる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "take care of",
+     "ja": "〜の世話をする・引き受ける"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll take care of the dishes.",
+     "ja": "お皿洗いは私がやっておくね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Who takes care of your dog?",
+     "ja": "犬の世話は誰がしてるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take care of yourself while I'm away.",
+     "ja": "私がいないあいだ、体に気をつけてね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I take care of my mother on weekends.",
+     "ja": "週末は母の世話をしてる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can you take care of the kids tonight?",
+     "ja": "今夜、子どもたちを見ててくれる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I need to take care of some work first.",
+     "ja": "先に少し仕事を片づけなきゃ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "look forward to",
+     "ja": "〜を楽しみにする"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm looking forward to the trip.",
+     "ja": "旅行が楽しみ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I look forward to seeing you.",
+     "ja": "会えるのを楽しみにしてるね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're really looking forward to the weekend.",
+     "ja": "週末がすごく楽しみ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "What are you looking forward to this year?",
+     "ja": "今年は何が楽しみ？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm looking forward to trying the new cafe.",
+     "ja": "新しいカフェに行くのが楽しみ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The kids are looking forward to summer vacation.",
+     "ja": "子どもたちは夏休みを楽しみにしてる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "worry about",
+     "ja": "〜を心配する"
+    },
+    {
+     "sp": "Mio",
+     "text": "Don't worry about me.",
+     "ja": "私のことは心配しないで。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm worried about my mom.",
+     "ja": "母のことが心配。"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's nothing to worry about.",
+     "ja": "心配することは何もないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I worry about money a lot.",
+     "ja": "お金のことをよく心配しちゃう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Stop worrying about the little things.",
+     "ja": "細かいことを気にするのはやめよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you worried about the test?",
+     "ja": "テストが心配なの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "come up with",
+     "ja": "思いつく・考え出す"
+    },
+    {
+     "sp": "Ren",
+     "text": "I came up with a good idea.",
+     "ja": "いいことを思いついた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can you come up with a better name?",
+     "ja": "もっといい名前、思いつく？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't come up with anything.",
+     "ja": "何も思いつかない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "She came up with a plan for the party.",
+     "ja": "彼女がパーティーの計画を考えてくれた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We need to come up with an answer by Friday.",
+     "ja": "金曜日までに答えを出さなきゃ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "How did you come up with that?",
+     "ja": "それ、どうやって思いついたの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "it turns out",
+     "ja": "実は〜だとわかる・結局〜になる"
+    },
+    {
+     "sp": "Mio",
+     "text": "It turns out he was right.",
+     "ja": "結局、彼が正しかったとわかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It turned out to be a great day.",
+     "ja": "結果的に最高の一日になった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It turns out the store was closed.",
+     "ja": "実はお店が閉まってたの。"
+    },
+    {
+     "sp": "Ren",
+     "text": "It turned out she was my neighbor.",
+     "ja": "なんと彼女はうちの近所の人だった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It turns out I didn't need it.",
+     "ja": "結局それはいらなかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The test turned out to be easy.",
+     "ja": "テストは、やってみたら簡単だった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "be about to",
+     "ja": "いまにも〜しそう・ちょうど〜するところ"
+    },
+    {
+     "sp": "Ren",
+     "text": "I was about to call you.",
+     "ja": "ちょうど電話しようとしてたところ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The movie is about to start.",
+     "ja": "映画がもうすぐ始まるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm about to leave the office.",
+     "ja": "いまから会社を出るところ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The sky is dark. It's about to snow.",
+     "ja": "空が暗い。いまにも雪が降りそう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We were about to eat dinner.",
+     "ja": "ちょうど晩ごはんを食べるところだった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The train is about to leave.",
+     "ja": "電車がもうすぐ出発するよ。"
+    }
+   ]
+  },
+  {
+   "id": "en11",
+   "lang": "en",
+   "langName": "英語",
+   "title": "第11回 2人の対話リスニング",
+   "scene": "日常会話",
+   "delivered": "2026-12-10",
+   "audio": null,
+   "lines": [
+    {
+     "sp": "Ren",
+     "text": "Can you remind me to call the dentist tomorrow?",
+     "ja": "明日、歯医者に電話するよう教えてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. I'll send you a message in the morning.",
+     "ja": "いいよ。朝、メッセージを送るね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What time does your train leave tomorrow?",
+     "ja": "明日、あなたの電車は何時に出るの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "At 8:15, so I'll leave home at 7:30.",
+     "ja": "8時15分だよ。だから家を7時30分に出るよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "This bag is heavier than I thought.",
+     "ja": "このバッグ、思ったより重い。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let me carry it for you. Your hands are full.",
+     "ja": "持ってあげるよ。あなたの手はふさがっているから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was the new Italian restaurant?",
+     "ja": "新しいイタリアンレストランはどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The pasta was great, but we waited almost an hour.",
+     "ja": "パスタは美味しかったけど、1時間近く待ったよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, does this train stop at the airport?",
+     "ja": "すみません、この電車は空港に停まりますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, it's the last stop. It takes about 40 minutes.",
+     "ja": "はい、終点です。約40分かかります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't find my car in this parking lot.",
+     "ja": "この駐車場で車が見つからない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Do you remember which floor we parked on?",
+     "ja": "何階に停めたか覚えてる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you help me move this sofa a little?",
+     "ja": "このソファを少し動かすのを手伝ってくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, which side do you want it on?",
+     "ja": "いいよ、どっち側に置きたい？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you lock the back door before we left?",
+     "ja": "出かける前に裏口の鍵をかけた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I think so, but I'm not completely sure.",
+     "ja": "かけたと思うけど、完全には自信がない。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long will it take to fix my watch?",
+     "ja": "私の時計を直すのにどれくらいかかりますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About a week. We have to order a new part.",
+     "ja": "1週間ほどです。新しい部品を取り寄せないといけません。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The weather is perfect for a walk today.",
+     "ja": "今日は散歩にぴったりの天気だね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's go to the park after lunch.",
+     "ja": "昼ごはんのあと公園に行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to send these flowers to my mother.",
+     "ja": "この花を母に送りたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Of course. Would you like to add a message card?",
+     "ja": "かしこまりました。メッセージカードを付けますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is the kitchen floor so wet?",
+     "ja": "どうしてキッチンの床がこんなに濡れてるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The dishwasher is leaking again. I'll call a repair shop.",
+     "ja": "食洗機がまた水漏れしてる。修理屋さんを呼ぶよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you free for lunch on Thursday?",
+     "ja": "木曜日の昼ごはん、空いてる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I am. Shall we try the new noodle shop?",
+     "ja": "空いてるよ。新しい麺のお店に行ってみよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I think I left my glasses in the meeting room.",
+     "ja": "メガネを会議室に置いてきたみたい。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll check when I go back there after this.",
+     "ja": "このあと戻るときに確認するよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is a ticket for the evening show?",
+     "ja": "夜のショーのチケットはいくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's 1,800 yen, but it's 1,200 for members.",
+     "ja": "1,800円ですが、会員は1,200円です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My neighbor gave us a big bag of oranges.",
+     "ja": "隣の人が大きな袋いっぱいのミカンをくれた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's kind of her. Let's take some to work.",
+     "ja": "優しい人だね。いくつか職場に持って行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can you send me the address of the restaurant?",
+     "ja": "レストランの住所を送ってくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. I'll send you a map link right now.",
+     "ja": "いいよ。今すぐ地図のリンクを送るね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The hotel is a little far from the station.",
+     "ja": "ホテルは駅から少し遠いね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's take a taxi when we arrive.",
+     "ja": "じゃあ着いたらタクシーに乗ろう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What's wrong with the printer this time?",
+     "ja": "プリンター、今度はどうしたの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The paper keeps getting stuck inside.",
+     "ja": "紙が中で何度も詰まるんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm thinking of joining a gym near my office.",
+     "ja": "職場の近くのジムに入ろうかと思ってる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Good idea. You could go before work.",
+     "ja": "いい考えだね。仕事の前に行けるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, where can I find the frozen food?",
+     "ja": "すみません、冷凍食品はどこですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's at the back of the store on the left.",
+     "ja": "お店の奥の左側です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I've had a headache since this morning.",
+     "ja": "今朝から頭痛がする。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Did you drink enough water? You were busy all day.",
+     "ja": "水はちゃんと飲んだ？今日は一日忙しかったから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "When is the next train to Osaka?",
+     "ja": "大阪行きの次の電車はいつですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's one at 3:20 but it's always crowded.",
+     "ja": "3時20分がありますが、いつも混んでいます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could we sit by the window, please?",
+     "ja": "窓側の席に座れますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, then a table will be ready in 5 minutes.",
+     "ja": "もちろんです。5分ほどで席がご用意できます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My son wants to start swimming lessons.",
+     "ja": "息子が水泳を習い始めたいって。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The sports center has classes for kids on Saturdays.",
+     "ja": "スポーツセンターでは土曜日に子ども向けのクラスがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is there a long line at the bank today?",
+     "ja": "今日はどうして銀行に長い列ができてるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's the end of the month. Everyone is paying bills.",
+     "ja": "月末だからだよ。みんな支払いをしているんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to bake a cake for Dad's birthday.",
+     "ja": "お父さんの誕生日にケーキを焼くつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll help. Do we have enough eggs?",
+     "ja": "手伝うよ。卵は足りる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is this the right bus for the city library?",
+     "ja": "これは市立図書館行きのバスですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "No, you need the green bus. It stops over there.",
+     "ja": "いいえ、緑のバスです。あそこに停まります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're almost out of rice.",
+     "ja": "お米がもうすぐなくなる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll buy some on my way home from work.",
+     "ja": "仕事の帰りに買ってくるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was your trip to Hokkaido?",
+     "ja": "北海道旅行はどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Beautiful, but it was much colder than I expected.",
+     "ja": "綺麗だったけど、思ったよりずっと寒かった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I change my appointment next week?",
+     "ja": "来週の予約を変更できますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, is Tuesday at 10:00 all right?",
+     "ja": "はい、火曜日の10時でよろしいですか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "The heater in my room stopped working.",
+     "ja": "部屋の暖房が止まっちゃった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Try changing the batteries in the remote first.",
+     "ja": "まずリモコンの電池を替えてみて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you know a good place to buy shoes?",
+     "ja": "靴を買ういいお店を知ってる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's a nice shop near the east exit of the station.",
+     "ja": "駅の東口の近くにいいお店があるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I need to get some cash before we go.",
+     "ja": "出かける前に現金を下ろさないと。"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's an ATM inside the convenience store.",
+     "ja": "コンビニの中にATMがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you hear about the new shopping mall?",
+     "ja": "新しいショッピングモールの話、聞いた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, it opens next month near the river.",
+     "ja": "うん、来月、川の近くにオープンするって。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's take a short break. My eyes are tired.",
+     "ja": "少し休憩しよう。目が疲れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Good idea. I'll make some tea.",
+     "ja": "いいね。お茶を入れるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How many people are coming to the meeting?",
+     "ja": "会議には何人来るの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "12, but two of them will join online.",
+     "ja": "12人だよ。でも2人はオンラインで参加する。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, is there a pharmacy in this building?",
+     "ja": "すみません、この建物に薬局はありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, on the first floor next to the cafe.",
+     "ja": "はい、1階のカフェの隣です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My computer is making a strange noise.",
+     "ja": "パソコンから変な音がする。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You should back up your files right away.",
+     "ja": "すぐにファイルをバックアップしたほうがいいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What would you like to drink with your meal?",
+     "ja": "食事と一緒に何を飲みますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Just hot tea, please. No sugar.",
+     "ja": "温かいお茶をください。砂糖なしで。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't sleep well when it's this hot.",
+     "ja": "こんなに暑いとよく眠れない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Try a cool shower before you go to bed.",
+     "ja": "寝る前に冷たいシャワーを浴びてみて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is it okay to leave my bike here overnight?",
+     "ja": "ここに自転車を一晩置いてもいいですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, but please lock it to the rack.",
+     "ja": "いいですよ。ラックに鍵をかけてくださいね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We should leave early to avoid the traffic.",
+     "ja": "渋滞を避けるために早く出よう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's meet at 6 tomorrow morning.",
+     "ja": "じゃあ明日の朝6時に会おう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you usually spend your weekends?",
+     "ja": "週末は普段どう過ごしてる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I clean the house on Saturday and relax on Sunday.",
+     "ja": "土曜日は家の掃除をして、日曜日はのんびりするよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The milk in the fridge has gone bad.",
+     "ja": "冷蔵庫の牛乳が傷んでる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll throw it out and buy a new one.",
+     "ja": "捨てて新しいのを買ってくるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do I turn on the hot water in this apartment?",
+     "ja": "このアパートのお湯はどうやって出すの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Press the button on the panel in the kitchen.",
+     "ja": "キッチンのパネルのボタンを押して。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you tell me how to get to the city museum?",
+     "ja": "市立博物館への行き方を教えてくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take the number five bus and get off at the third stop.",
+     "ja": "5番のバスに乗って、3つ目の停留所で降りてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm worried about my job interview tomorrow.",
+     "ja": "明日の就職面接が心配。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Just be yourself and speak slowly.",
+     "ja": "自分らしく、ゆっくり話せば大丈夫。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Our neighbors are having a party tonight.",
+     "ja": "隣の人たちが今夜パーティーをするって。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I hope it won't be too noisy.",
+     "ja": "うるさくならないといいけど。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I try on these shoes in a larger size?",
+     "ja": "この靴の大きいサイズを試着できますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Of course, let me check if we have them.",
+     "ja": "もちろんです。在庫があるか確認します。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why are you taking the stairs today?",
+     "ja": "今日はどうして階段を使っているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm trying to get more exercise during the day.",
+     "ja": "日中にもっと運動しようと思って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Our flight has been moved to a different gate.",
+     "ja": "私たちの飛行機は別のゲートに変更になった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Which one? We should hurry.",
+     "ja": "どこ？急がないと。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The meeting room is booked until 3:00.",
+     "ja": "会議室は3時まで予約が入っている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's use the small room next to it.",
+     "ja": "じゃあ隣の小さい部屋を使おう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you remember to buy a birthday card for Grandma?",
+     "ja": "おばあちゃんの誕生日カードを買うの覚えてた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Oh, no. I forgot. I'll get one tomorrow.",
+     "ja": "あ、だめ。忘れた。明日買ってくる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long does it take to walk to the beach?",
+     "ja": "ビーチまで歩いてどれくらいかかる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 20 minutes, but the road is a little steep.",
+     "ja": "約20分。でも道が少し急だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "This jacket has a small hole in the pocket.",
+     "ja": "このジャケット、ポケットに小さい穴がある。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm sorry. Would you like an exchange or a refund?",
+     "ja": "申し訳ありません。交換と返金、どちらにしますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like a room for two nights, please.",
+     "ja": "2泊の部屋をお願いします。"
+    },
+    {
+     "sp": "Mio",
+     "text": "We have a twin room with a view of the mountains.",
+     "ja": "山の見えるツインルームがありますよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to start keeping a diary in English.",
+     "ja": "英語で日記をつけ始めるつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's a good way to practice writing every day.",
+     "ja": "毎日書く練習にはいい方法だね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My phone screen is too dark to read outside.",
+     "ja": "スマホの画面が外では暗くて読めない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You can make it brighter in the settings.",
+     "ja": "設定で明るくできるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Where should we put the Christmas tree this year?",
+     "ja": "今年はクリスマスツリーをどこに置こう？"
+    },
+    {
+     "sp": "Mio",
+     "text": "How about next to the window in the living room?",
+     "ja": "リビングの窓の隣はどう？"
+    },
+    {
+     "sp": "Ren",
+     "text": "I think it's going to snow tonight.",
+     "ja": "今夜は雪が降りそう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then we should leave the car at home tomorrow.",
+     "ja": "じゃあ明日は車を家に置いていこう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Have you finished the report for the manager?",
+     "ja": "マネージャーへのレポートは終わった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Almost. I just need to add the charts.",
+     "ja": "ほぼ。あとはグラフを足すだけ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you have any rooms available this weekend?",
+     "ja": "今週末、空いている部屋はありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm sorry. We're fully booked until Monday.",
+     "ja": "申し訳ありません。月曜日まで満室です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me. Can I use this coupon here?",
+     "ja": "すみません。このクーポンはここで使えますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes. It gives you 10% off everything.",
+     "ja": "はい。全品10%引きになります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How often do you call your parents?",
+     "ja": "ご両親にはどれくらいの頻度で電話する？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About once a week, usually on Sunday evenings.",
+     "ja": "週に1回くらい。たいてい日曜の夜。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The road to the airport is closed because of an accident.",
+     "ja": "事故のため空港への道が閉鎖されている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's take the train instead. It's safer.",
+     "ja": "代わりに電車で行こう。そのほうが安全。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you show me how to use this copy machine?",
+     "ja": "このコピー機の使い方を教えてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Put your paper here and press the green button.",
+     "ja": "いいよ。ここに紙を置いて緑のボタンを押して。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I've decided to learn how to play the piano.",
+     "ja": "ピアノの弾き方を習うことにした。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's great. When are you starting lessons?",
+     "ja": "いいね。レッスンはいつ始めるの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My father fell asleep on the sofa again.",
+     "ja": "お父さんがまたソファで寝ちゃった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's put a blanket on him. It's getting cold.",
+     "ja": "毛布をかけてあげよう。寒くなってきた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, are there any seats left for tonight's concert?",
+     "ja": "すみません、今夜のコンサートの席は残っていますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Only a few, and they're in the back.",
+     "ja": "少しだけ。しかも後ろのほうです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why are you buying so many vegetables?",
+     "ja": "どうしてそんなにたくさん野菜を買うの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm going to make soup for the whole week.",
+     "ja": "1週間分のスープを作るつもりだから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My grandmother wants to learn to use a tablet.",
+     "ja": "祖母がタブレットの使い方を覚えたがっている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I can teach her this weekend if she likes.",
+     "ja": "よければ今週末に教えるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much does it cost to send this package to Osaka?",
+     "ja": "この荷物を大阪まで送るといくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It depends on the size. Let me measure it.",
+     "ja": "大きさによります。測ってみますね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm sorry I missed your call last night.",
+     "ja": "昨夜は電話に出られなくてごめん。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's okay. I just wanted to ask about Saturday.",
+     "ja": "大丈夫。土曜日のことを聞きたかっただけ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a place to leave our luggage at the station?",
+     "ja": "駅に荷物を預ける場所はある？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, there are lockers near the south exit.",
+     "ja": "うん、南口の近くにロッカーがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is this cafe always this quiet?",
+     "ja": "このカフェはいつもこんなに静かなの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "On weekdays, yes. It gets busy on weekends.",
+     "ja": "平日はね。週末は混むよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I need a new pair of glasses.",
+     "ja": "新しいメガネが必要だ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The shop in the mall can make them in an hour.",
+     "ja": "モールのお店なら1時間で作れるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Who's going to pick up the kids today?",
+     "ja": "今日は誰が子どもたちを迎えに行く？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I will. I'm finishing work early this afternoon.",
+     "ja": "私が行く。今日は午後早く仕事が終わるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The coffee machine at work is broken again.",
+     "ja": "職場のコーヒーマシンがまた壊れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's go to the cafe downstairs during our break.",
+     "ja": "休憩時間に下のカフェに行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could I have a bag for this, please?",
+     "ja": "これに袋を付けてもらえますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. That will be five yen extra.",
+     "ja": "もちろんです。5円追加になります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The kids are bored. What can we do today?",
+     "ja": "子どもたちが退屈している。今日は何をしよう？"
+    },
+    {
+     "sp": "Mio",
+     "text": "How about baking cookies together?",
+     "ja": "一緒にクッキーを焼くのはどう？"
+    },
+    {
+     "sp": "Ren",
+     "text": "What did the doctor say about your knee?",
+     "ja": "膝についてお医者さんは何て言ってた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "She told me to rest it for two weeks.",
+     "ja": "2週間安静にするように言われた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's plant some tomatoes in the garden this year.",
+     "ja": "今年は庭にトマトを植えよう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Good idea. We'll need to buy some soil first.",
+     "ja": "いいね。まず土を買わないと。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me. I think there's a mistake on my bill.",
+     "ja": "すみません。請求書に間違いがあると思うのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let me check. Oh, you're right. I'm very sorry.",
+     "ja": "確認します。あ、本当ですね。申し訳ありません。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How did you get here so fast?",
+     "ja": "どうやってそんなに早く着いたの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "My brother gave me a ride on his way to work.",
+     "ja": "兄が仕事のついでに乗せてくれた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to open a savings account.",
+     "ja": "普通預金口座を開きたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Please fill out this form and show me your ID.",
+     "ja": "かしこまりました。この用紙に記入して、身分証を見せてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm sorry, the soup of the day is sold out.",
+     "ja": "申し訳ありません、本日のスープは売り切れです。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's okay. I'll have a salad instead.",
+     "ja": "大丈夫です。代わりにサラダにします。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The batteries in the smoke alarm are low.",
+     "ja": "火災報知器の電池が少なくなっている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll replace them tonight after dinner.",
+     "ja": "夕食のあと今夜替えるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you going to the company party next Friday?",
+     "ja": "来週の金曜日の会社のパーティーに行く？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'd like to, but I have a business trip that week.",
+     "ja": "行きたいけど、その週は出張があるんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "This soup needs a little more salt.",
+     "ja": "このスープ、あと少し塩が要るね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Be careful. Too much salt isn't good for you.",
+     "ja": "気を付けて。塩の摂りすぎは体によくないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me. How often does the bus come?",
+     "ja": "すみません。バスはどれくらいの頻度で来ますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Every 12 minutes during the day.",
+     "ja": "日中は12分ごとです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why does this room smell like paint?",
+     "ja": "どうしてこの部屋はペンキ臭いの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "They painted the walls yesterday. Let's open the windows.",
+     "ja": "昨日壁を塗ったから。窓を開けよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I've been working late every day this week.",
+     "ja": "今週は毎日残業している。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You should take a day off soon.",
+     "ja": "そろそろ休みを取ったほうがいいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you lower the volume on the TV?",
+     "ja": "テレビの音量を下げてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sorry. Is the baby sleeping?",
+     "ja": "ごめん。赤ちゃんが寝てるの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My train was delayed for 30 minutes this morning.",
+     "ja": "今朝、電車が30分遅れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Was there a problem on the line?",
+     "ja": "線路で何か問題があったの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much do I owe you for the concert ticket?",
+     "ja": "コンサートのチケット代、いくら払えばいい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It was 6,000 yen, but you can pay me later.",
+     "ja": "6,000円だったけど、支払いはあとでいいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you think it will rain this afternoon?",
+     "ja": "午後は雨が降ると思う？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The sky looks dark. Take an umbrella just in case.",
+     "ja": "空が暗いね。念のため傘を持って行って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you check if my order has been shipped?",
+     "ja": "注文が発送されたか確認してくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, it left our warehouse this morning.",
+     "ja": "うん、今朝うちの倉庫を出たよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm looking for a gift for my coworker.",
+     "ja": "同僚へのプレゼントを探している。"
+    },
+    {
+     "sp": "Mio",
+     "text": "How about some nice coffee? Everyone likes that.",
+     "ja": "美味しいコーヒーはどう？みんな喜ぶよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The line for the ferry is very long.",
+     "ja": "フェリーの列がすごく長い。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's buy our tickets online while we wait.",
+     "ja": "待っている間にオンラインでチケットを買おう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you keep your plants so green?",
+     "ja": "どうして植物がそんなに元気なの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I put them near the window and water them twice a week.",
+     "ja": "窓の近くに置いて、週に2回水をやるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you sign here to receive the package?",
+     "ja": "荷物を受け取るためにここにサインしてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Do you need my full name?",
+     "ja": "いいよ。本名が必要？"
+    },
+    {
+     "sp": "Ren",
+     "text": "We need to clean the garage this weekend.",
+     "ja": "今週末はガレージを掃除しないと。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Okay. Let's start early before it gets hot.",
+     "ja": "いいよ。暑くなる前に早く始めよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How often do you go back to your hometown?",
+     "ja": "故郷にはどれくらいの頻度で帰る？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Twice a year, in summer and at New Year's.",
+     "ja": "年に2回。夏とお正月。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I left my wallet at home. Can you lend me some money?",
+     "ja": "財布を家に忘れた。お金を貸してくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, how much do you need for lunch?",
+     "ja": "いいよ、昼ごはんにいくら要る？"
+    },
+    {
+     "sp": "Ren",
+     "text": "What time does the swimming pool close?",
+     "ja": "プールは何時に閉まるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It closes at 9:00, but the last entry is at 8:00.",
+     "ja": "9時閉館だけど、最終入場は8時だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My uncle is coming to visit from Canada next week.",
+     "ja": "来週、カナダから叔父が訪ねてくるんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's exciting. How long will he stay?",
+     "ja": "それは楽しみだね。どれくらい滞在するの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a cheaper way to get to the city center?",
+     "ja": "市内中心部へ行くもっと安い方法はある？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The bus is cheaper, but it takes twice as long.",
+     "ja": "バスのほうが安いけど、倍の時間がかかる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm trying to eat less sugar these days.",
+     "ja": "最近は砂糖を控えるようにしている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Me too. I stopped putting sugar in my coffee.",
+     "ja": "私も。コーヒーに砂糖を入れるのをやめた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I want to buy a new bike, but they're expensive.",
+     "ja": "新しい自転車が欲しいけど、高いんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Have you looked at used ones? Some are almost new.",
+     "ja": "中古を見た？ほぼ新品みたいなのもあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The washing machine has finished.",
+     "ja": "洗濯機が終わったよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can you hang the clothes outside? It's sunny.",
+     "ja": "服を外に干してくれる？晴れてるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, where is the nearest taxi stand?",
+     "ja": "すみません、一番近いタクシー乗り場はどこですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Go out the north exit and you'll see it on your right.",
+     "ja": "北口を出ると右側にあります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was the movie you saw on Sunday?",
+     "ja": "日曜日に見た映画はどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The ending was a surprise. I'd love to see it again.",
+     "ja": "結末が意外だった。また見たいな。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to cancel my reservation for tonight.",
+     "ja": "今夜の予約をキャンセルしたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Certainly. May I have your name, please?",
+     "ja": "かしこまりました。お名前を教えてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is the bakery closed today?",
+     "ja": "今日はパン屋さん閉まってるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The owner is on vacation until next Monday.",
+     "ja": "店主が来週の月曜日まで休暇中なんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, is this road safe to walk at night?",
+     "ja": "すみません、この道は夜歩いても安全ですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, but the street lights are dark near the park.",
+     "ja": "はい。でも公園の近くの街灯は暗いです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can you help me choose a tie for the wedding?",
+     "ja": "結婚式用のネクタイ選びを手伝ってくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. What color is your suit?",
+     "ja": "いいよ。スーツは何色？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My daughter has a cold, so I'll work from home.",
+     "ja": "娘が風邪をひいたから、在宅勤務するよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Okay. Let me know if you need anything.",
+     "ja": "わかった。何か必要なものがあれば言ってね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How far is the hotel from the beach?",
+     "ja": "ホテルからビーチまでどれくらい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's just a 5-minute walk.",
+     "ja": "歩いてたった5分だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I want to cook dinner, but I'm too tired tonight.",
+     "ja": "夕食を作りたいけど、今夜は疲れすぎてる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's just order some food and relax.",
+     "ja": "食べ物を注文してのんびりしよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What time should we arrive at the airport?",
+     "ja": "空港には何時に着くべき？"
+    },
+    {
+     "sp": "Mio",
+     "text": "2 hours before the flight, so around 10.",
+     "ja": "飛行機の2時間前。10時頃だね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a place to charge my phone on this train?",
+     "ja": "この電車にスマホを充電する場所はある？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, there's an outlet under each window seat.",
+     "ja": "うん、窓側の席の下にコンセントがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're having a barbecue on Sunday. Can you come?",
+     "ja": "日曜日にバーベキューをするんだ。来られる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'd love to. What should I bring?",
+     "ja": "ぜひ行きたい。何を持って行けばいい？"
+    },
+    {
+     "sp": "Ren",
+     "text": "The elevator is out of order, I'm afraid.",
+     "ja": "エレベーターが故障中なんだ。ごめんね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's all right. I'll take the stairs.",
+     "ja": "大丈夫。階段を使うよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I've lost my house key again.",
+     "ja": "また家の鍵をなくした。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's make a spare one and leave it with the neighbor.",
+     "ja": "予備を作って隣の人に預けておこう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What's the best time to visit Kyoto?",
+     "ja": "京都を訪れる一番いい時期はいつ？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Autumn when the leaves turn red and yellow.",
+     "ja": "紅葉が赤や黄色になる秋だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The restaurant is closed on Mondays.",
+     "ja": "そのレストランは月曜日が定休日だ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's go tomorrow instead.",
+     "ja": "じゃあ代わりに明日行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you check the tire pressure, please?",
+     "ja": "タイヤの空気圧を確認してくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Of course, the front tires look a little low.",
+     "ja": "もちろんです。前のタイヤが少し減っていますね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't believe how expensive vegetables are now.",
+     "ja": "野菜が今こんなに高いなんて信じられない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's try growing some on the balcony.",
+     "ja": "ベランダで育ててみよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Who left the lights on in the meeting room?",
+     "ja": "誰が会議室の電気を付けっぱなしにしたの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I did. Sorry, I'll turn them off now.",
+     "ja": "私だ。ごめん、今消してくる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you taking the dog for a walk now?",
+     "ja": "今、犬の散歩に行くの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes. Do you want to come with us?",
+     "ja": "うん。一緒に来る？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I borrow this e-book on the library app?",
+     "ja": "図書館アプリでこの電子書籍を借りられる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes. After two weeks, it's returned automatically.",
+     "ja": "うん。2週間たつと自動で返却されるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you help me carry these boxes to the car?",
+     "ja": "この箱を車まで運ぶのを手伝ってくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Of course. How many are there?",
+     "ja": "もちろん。いくつあるの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you get to work when it snows?",
+     "ja": "雪の日はどうやって通勤してる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I take the subway. The roads are too dangerous.",
+     "ja": "地下鉄。道が危なすぎるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The sink in the bathroom is blocked.",
+     "ja": "浴室のシンクが詰まっている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll buy something to clean it at the drugstore.",
+     "ja": "ドラッグストアで洗浄剤を買ってくるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you think this sweater will fit my father?",
+     "ja": "このセーターはお父さんに合うと思う？"
+    },
+    {
+     "sp": "Mio",
+     "text": "What size does he usually wear?",
+     "ja": "普段は何サイズを着てる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're going to be late. The traffic is terrible.",
+     "ja": "遅れそう。渋滞がひどい。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll call the restaurant and tell them.",
+     "ja": "レストランに電話して伝えるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is breakfast served in the room or in the dining hall?",
+     "ja": "朝食は部屋と食堂のどちらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "In the dining hall on the second floor from 7:00.",
+     "ja": "2階の食堂で7時からです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to buy a ticket for the next ferry.",
+     "ja": "次のフェリーのチケットを買いたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It leaves in 15 minutes from pier number two.",
+     "ja": "2番乗り場から15分後に出ます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to start running every morning.",
+     "ja": "毎朝走り始めるつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's great. Start slowly or you'll get tired of it.",
+     "ja": "いいね。ゆっくり始めないと嫌になるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long have you been waiting here?",
+     "ja": "ここでどれくらい待ってるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Only 5 minutes. The bus should come soon.",
+     "ja": "まだ5分。バスがそろそろ来るはず。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The printer on this floor is out of toner.",
+     "ja": "この階のプリンターはトナー切れだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll order some. Use the one downstairs for now.",
+     "ja": "注文しておくよ。とりあえず下のを使って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm planning a surprise party for my wife.",
+     "ja": "妻にサプライズパーティーを計画している。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's sweet. Do you need help with the food?",
+     "ja": "素敵だね。食べ物の手伝いが要る？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why did you choose this apartment?",
+     "ja": "どうしてこのアパートを選んだの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's close to work and the rent is reasonable.",
+     "ja": "職場に近くて家賃も手頃だから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you tell me when we arrive at Central Park?",
+     "ja": "セントラルパークに着いたら教えてくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, it's the fourth stop from here.",
+     "ja": "もちろんです。ここから4つ目の停留所です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The air in this room is a little dry.",
+     "ja": "この部屋の空気が少し乾燥している。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's put a bowl of water near the heater.",
+     "ja": "暖房の近くに水の入ったボウルを置こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What are you making for dinner tonight?",
+     "ja": "今夜の夕食は何を作るの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Fried fish and a salad. It'll be ready at 7.",
+     "ja": "魚のフライとサラダ。7時にできるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, can I take photos inside the temple?",
+     "ja": "すみません、お寺の中で写真を撮れますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Outside is fine, but please don't take any inside.",
+     "ja": "外はいいですが、中では撮らないでください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I need to finish this work by Friday.",
+     "ja": "金曜日までにこの仕事を終わらせないと。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Tell me if there's anything I can help with.",
+     "ja": "手伝えることがあれば言ってね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My son lost his school bag on the bus.",
+     "ja": "息子がバスに学校のカバンを置き忘れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Call the bus company. They keep lost items for a week.",
+     "ja": "バス会社に電話して。忘れ物は1週間保管されるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why did you change your hairstyle?",
+     "ja": "どうして髪型を変えたの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I wanted something easier to take care of.",
+     "ja": "手入れが楽なものにしたかったから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How many bags can I check in for this flight?",
+     "ja": "この飛行機では荷物をいくつ預けられますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Two bags up to 23 kg each.",
+     "ja": "1つ23kgまでで2つです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're out of coffee filters.",
+     "ja": "コーヒーフィルターが切れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'll add them to the shopping list.",
+     "ja": "買い物リストに加えておくよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is your new apartment close to the station?",
+     "ja": "新しいアパートは駅に近いの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's about 10 minutes on foot, but it's very quiet.",
+     "ja": "歩いて約10分。でもとても静かだよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm sorry, but this seat is reserved.",
+     "ja": "申し訳ありません、その席は予約席です。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Oh, I didn't know. I'll find another one.",
+     "ja": "あ、知らなかった。別の席を探すよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How many slices of bread should I buy?",
+     "ja": "パンは何斤買えばいい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "One bag of eight should be enough for breakfast.",
+     "ja": "8枚入り1袋で朝食用に十分だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you see the warning about heavy rain tonight?",
+     "ja": "今夜の大雨の警報を見た？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, I'm going to leave work a little early.",
+     "ja": "うん、仕事を少し早く切り上げるつもり。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you like your new job?",
+     "ja": "新しい仕事は気に入ってる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The work is hard, but my coworkers are friendly.",
+     "ja": "仕事は大変だけど、同僚が優しい。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you pass me the remote on the table?",
+     "ja": "テーブルの上のリモコンを取ってくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Here you are. Are you going to watch the news?",
+     "ja": "はいどうぞ。ニュースを見るの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My parents are visiting us this weekend.",
+     "ja": "今週末、両親が訪ねてくる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's clean the guest room tomorrow.",
+     "ja": "じゃあ明日、客間を掃除しよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to buy a phone case for this model.",
+     "ja": "この機種のスマホケースを買いたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Here are the ones we have. The blue one is popular.",
+     "ja": "こちらにあるものです。青いのが人気です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, does this museum have a cafe?",
+     "ja": "すみません、この博物館にはカフェがありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, on the top floor it has a nice view of the city.",
+     "ja": "はい、最上階にあって街の眺めがいいですよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is the station so crowded this evening?",
+     "ja": "どうして今夜は駅がこんなに混んでいるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There was a big baseball game nearby.",
+     "ja": "近くで大きな野球の試合があったから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long does this medicine take to work?",
+     "ja": "この薬は効くまでどれくらいかかりますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 30 minutes. Take it with water.",
+     "ja": "約30分です。水と一緒に飲んでください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's ask for the check. It's getting late.",
+     "ja": "お会計をお願いしよう。遅くなってきた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You're right. I'll pay this time.",
+     "ja": "そうだね。今回は私が払うよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I hear the museum has a new exhibition.",
+     "ja": "博物館に新しい展示があるそうだね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, it's about ancient Egypt. Let's go together.",
+     "ja": "うん、古代エジプトについて。一緒に行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you hold this ladder while I change the light?",
+     "ja": "電気を替える間、この脚立を押さえてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Be careful up there.",
+     "ja": "いいよ。上のほう、気を付けて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I've been feeling tired every afternoon.",
+     "ja": "最近、午後になるといつも疲れている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Maybe you should take a short walk after lunch.",
+     "ja": "昼ごはんのあと少し散歩したらいいかも。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What's the easiest way to get to the stadium?",
+     "ja": "スタジアムへの一番簡単な行き方は？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take the shuttle bus from the station. It's free.",
+     "ja": "駅からシャトルバスに乗って。無料だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I didn't sleep well because of the noise outside.",
+     "ja": "外の騒音でよく眠れなかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Was there construction work last night?",
+     "ja": "昨夜、工事があったの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much are these apples?",
+     "ja": "このリンゴはいくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "They're 150 yen each or a bag of six for 700 yen.",
+     "ja": "1つ150円、6個入りの袋は700円です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to be a little late for the meeting.",
+     "ja": "会議に少し遅れそう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "No problem. We'll start without you.",
+     "ja": "大丈夫。あなたなしで始めるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The wind is so strong today.",
+     "ja": "今日は風がとても強い。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Hold on to your hat when we cross the bridge.",
+     "ja": "橋を渡るときは帽子を押さえてて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you bring a jacket? It gets cold at night here.",
+     "ja": "ジャケットを持ってきた？ここは夜冷えるよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, I put one in my backpack.",
+     "ja": "うん、リュックに入れた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, where's the information desk?",
+     "ja": "すみません、案内所はどこですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's next to the main entrance on your left.",
+     "ja": "正面入口の隣、左側です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "This box of chocolates is from my trip to Belgium.",
+     "ja": "このチョコレートの箱はベルギー旅行のお土産だよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Thank you. Let's share them with everyone.",
+     "ja": "ありがとう。みんなで分けよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why don't you take the day off tomorrow?",
+     "ja": "明日休みを取ったらどう？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I can't. I have an important presentation.",
+     "ja": "無理。大事なプレゼンがあるんだ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I pay for the hotel when I check out?",
+     "ja": "チェックアウトのときにホテル代を払えますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes. We accept cash and all major credit cards.",
+     "ja": "はい。現金と主要なクレジットカードが使えます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much does it cost to fix a broken screen?",
+     "ja": "壊れた画面を直すといくらかかりますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 12,000 yen and it takes one day.",
+     "ja": "約12,000円で、1日かかります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The kids want to go to the zoo this Saturday.",
+     "ja": "子どもたちが今週の土曜日に動物園に行きたがっている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The forecast says rain. How about the aquarium?",
+     "ja": "天気予報は雨だって。水族館はどう？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My back hurts from sitting at my desk all day.",
+     "ja": "一日中デスクに座っているから背中が痛い。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You should stand up and stretch every hour.",
+     "ja": "1時間ごとに立ってストレッチしたほうがいいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do I get a parking ticket for this lot?",
+     "ja": "この駐車場の駐車券はどうやって取るの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take one from the machine at the entrance.",
+     "ja": "入口の機械から取って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm thinking of painting the kitchen walls.",
+     "ja": "キッチンの壁を塗ろうかと思っている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "What color are you thinking of?",
+     "ja": "何色にしようと思ってる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a convenience store near the campsite?",
+     "ja": "キャンプ場の近くにコンビニはありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The closest one is about 15 minutes by car.",
+     "ja": "一番近いのは車で約15分です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My sister is getting married in June.",
+     "ja": "妹が6月に結婚するんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Congratulations. Is the wedding going to be in Tokyo?",
+     "ja": "おめでとう。結婚式は東京であるの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "We have a lot of leftovers from the party.",
+     "ja": "パーティーの残り物がたくさんある。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's put them in boxes and freeze some.",
+     "ja": "箱に入れて、いくつか冷凍しよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, what time is check out?",
+     "ja": "すみません、チェックアウトは何時ですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's at 11 but you can leave your bags here after that.",
+     "ja": "11時ですが、そのあとも荷物を預けられます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My daughter is learning to ride a bike.",
+     "ja": "娘が自転車に乗る練習をしている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's wonderful. Is she still using training wheels?",
+     "ja": "素敵だね。まだ補助輪を使ってる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long have you worked at this company?",
+     "ja": "この会社にはどれくらい勤めているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Almost 10 years. Time goes by quickly.",
+     "ja": "もうすぐ10年。時間が経つのは早いね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I get a refund if I cancel my flight?",
+     "ja": "飛行機をキャンセルしたら返金されますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Only if you cancel at least three days before.",
+     "ja": "3日前までにキャンセルした場合だけです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, which platform is the train to Nagoya?",
+     "ja": "すみません、名古屋行きの電車は何番ホームですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Platform six. It leaves in about 10 minutes.",
+     "ja": "6番ホームです。約10分後に出ます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I want to start saving money for a trip abroad.",
+     "ja": "海外旅行のために貯金を始めたい。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Try putting away a little every month.",
+     "ja": "毎月少しずつ貯めてみて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The neighbor's dog keeps coming into our yard.",
+     "ja": "隣の犬がうちの庭に何度も入ってくる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's talk to them about fixing the fence.",
+     "ja": "フェンスを直すよう話してみよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you have this shirt in a different color?",
+     "ja": "このシャツの別の色はありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "We have it in white and light blue.",
+     "ja": "白と水色があります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What do you usually have for breakfast?",
+     "ja": "朝食には普段何を食べる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Toast and coffee. I don't have much time in the morning.",
+     "ja": "トーストとコーヒー。朝はあまり時間がないから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We should buy a present for our teacher.",
+     "ja": "先生にプレゼントを買おう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's ask everyone in the class to give 300 yen.",
+     "ja": "クラスのみんなに300円ずつ出してもらおう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is it far to the next gas station?",
+     "ja": "次のガソリンスタンドまで遠い？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 10 kilometers, so we should be fine.",
+     "ja": "約10kmだから大丈夫のはず。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My aunt just had a baby girl.",
+     "ja": "叔母が女の赤ちゃんを産んだよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Congratulations. What's her name?",
+     "ja": "おめでとう。名前は何？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, could you explain the bus map to me?",
+     "ja": "すみません、このバス路線図を説明してくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, we're here and the museum is at the end of the red line.",
+     "ja": "もちろんです。私たちはここで、博物館は赤い線の終点です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to the hardware store. Need anything?",
+     "ja": "ホームセンターに行くけど、何か要る？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, could you get some light bulbs for the hallway?",
+     "ja": "うん、廊下用の電球を買ってきてくれる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is the water so cold this morning?",
+     "ja": "今朝はどうして水がこんなに冷たいの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The water heater might be broken again.",
+     "ja": "給湯器がまた壊れたのかも。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't decide between the blue and the gray coat.",
+     "ja": "青と灰色のどっちのコートにするか決められない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "The gray one goes with more of your clothes.",
+     "ja": "灰色のほうが手持ちの服に合わせやすいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is the parking fee per hour?",
+     "ja": "駐車料金は1時間いくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's 300 yen for the first hour and 200 after that.",
+     "ja": "最初の1時間は300円、そのあとは200円です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's have dinner on the balcony tonight.",
+     "ja": "今夜はベランダで夕食にしよう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Good idea. It's warm enough now.",
+     "ja": "いいね。もう十分暖かいから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The store is giving free samples of the new bread.",
+     "ja": "お店が新しいパンの無料サンプルを配っている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's try one. It smells delicious.",
+     "ja": "1つ試してみよう。美味しそうな匂いがする。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you call the plumber about the leak?",
+     "ja": "水漏れについて配管工に電話した？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, he's coming tomorrow morning at 9:00.",
+     "ja": "うん、明日の朝9時に来るよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, could you tell me what this sign says?",
+     "ja": "すみません、この看板に何と書いてあるか教えてくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It says the store is closed for cleaning today.",
+     "ja": "今日は清掃のため店が閉まっていると書いてあります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a discount if I buy two?",
+     "ja": "2つ買うと割引がありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, the second one is half price.",
+     "ja": "はい、2つ目は半額です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to take a cooking class this spring.",
+     "ja": "この春、料理教室に通うつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That sounds fun. What kind of food?",
+     "ja": "楽しそう。どんな料理？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was the weather during your vacation?",
+     "ja": "休暇中の天気はどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sunny every day, except for the last morning.",
+     "ja": "最後の朝以外、毎日晴れだった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My phone bill was much higher this month.",
+     "ja": "今月のスマホ代がずっと高かった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Did you use a lot of data while traveling?",
+     "ja": "旅行中にデータをたくさん使った？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can you recommend a good place for a family dinner?",
+     "ja": "家族で夕食に行くいい場所を教えてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The restaurant by the river has a children's menu.",
+     "ja": "川沿いのレストランには子ども向けメニューがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I need to renew my driver's license this year.",
+     "ja": "今年、運転免許を更新しないといけない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You can do it at the police station near the city hall.",
+     "ja": "市役所の近くの警察署でできるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How did you learn to cook so well?",
+     "ja": "どうやってそんなに料理が上手くなったの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "My mother taught me when I was in high school.",
+     "ja": "高校生のとき母に教わった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The towels in the bathroom are still wet.",
+     "ja": "浴室のタオルがまだ濡れている。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's put them in the dryer for 20 minutes.",
+     "ja": "乾燥機に20分入れよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you remember all your passwords?",
+     "ja": "パスワードを全部どうやって覚えているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I write them down and keep the notebook at home.",
+     "ja": "ノートに書いて家に保管している。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there anything good on the menu for kids?",
+     "ja": "子ども向けの美味しいメニューはありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The small hamburger set is very popular with children.",
+     "ja": "小さいハンバーガーセットが子どもにとても人気です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to visit my grandparents during the holidays.",
+     "ja": "休みの間に祖父母を訪ねるつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's nice. Do they live far away?",
+     "ja": "いいね。遠くに住んでるの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, is this the end of the line?",
+     "ja": "すみません、ここが列の最後ですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, the wait is about 30 minutes.",
+     "ja": "はい、待ち時間は約30分です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The meeting has been moved to tomorrow morning.",
+     "ja": "会議は明日の朝に変更になった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Thanks for telling me. What time does it start?",
+     "ja": "教えてくれてありがとう。何時に始まる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My laptop won't turn on this morning.",
+     "ja": "今朝、ノートパソコンが起動しない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Did you charge it last night?",
+     "ja": "昨夜充電した？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could we have a little more time to decide?",
+     "ja": "決めるのにもう少し時間をくださいますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Of course, please call me when you're ready.",
+     "ja": "もちろんです。準備ができたら電話してください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The library has a lot of new books this month.",
+     "ja": "図書館は今月新しい本がたくさんある。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's go after work and look around.",
+     "ja": "仕事のあとに行って見てみよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why are you wearing two sweaters?",
+     "ja": "どうしてセーターを2枚着ているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "The heater in my office isn't working.",
+     "ja": "職場の暖房が壊れているから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you have a smaller size of this sweater?",
+     "ja": "このセーターの小さいサイズはありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm sorry. This is the smallest one we have.",
+     "ja": "申し訳ありません。これが一番小さいサイズです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do I need to make a reservation for the tour?",
+     "ja": "ツアーには予約が必要ですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, and it's best to book a day before.",
+     "ja": "はい、前日までに予約するのがおすすめです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to repaint my old bicycle.",
+     "ja": "古い自転車を塗り直すつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "What color? Something bright would be safer at night.",
+     "ja": "何色？明るい色のほうが夜は安全だよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long is the drive to your parents' house?",
+     "ja": "ご両親の家まで車でどれくらい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 3 hours if there's no traffic.",
+     "ja": "渋滞がなければ約3時間。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, I'm looking for a book about gardening.",
+     "ja": "すみません、ガーデニングの本を探しているのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Gardening books are on the second floor by the stairs.",
+     "ja": "ガーデニングの本は2階の階段のそばです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The power went out during the storm last night.",
+     "ja": "昨夜の嵐で停電した。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Ours too. It came back on around midnight.",
+     "ja": "うちも。真夜中頃に復旧したよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to repaint the fence this weekend.",
+     "ja": "今週末、フェンスを塗り直すつもり。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Do you need any help? I'm free on Sunday.",
+     "ja": "手伝いが要る？日曜日は空いてるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Shall we eat inside or on the terrace?",
+     "ja": "中とテラスのどちらで食べよう？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Inside, please. It's a little windy today.",
+     "ja": "中でお願いします。今日は少し風が強いので。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I have to get up early for my flight tomorrow.",
+     "ja": "明日の飛行機のために早く起きないと。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then you should go to bed soon.",
+     "ja": "じゃあそろそろ寝たほうがいいよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is it to rent a car for the weekend?",
+     "ja": "週末に車を借りるといくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 15,000 yen, including insurance.",
+     "ja": "保険込みで約15,000円です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you nervous about speaking at the conference?",
+     "ja": "学会で発表するのに緊張してる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "A little. I've never spoken in front of so many people.",
+     "ja": "少し。こんなに大勢の前で話したことがないから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, could you take a picture of us?",
+     "ja": "すみません、私たちの写真を撮ってくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Should I include the mountains behind you?",
+     "ja": "もちろんです。後ろの山も入れますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, how long is the wait for a table?",
+     "ja": "すみません、席の待ち時間はどれくらいですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 20 minutes. May I have your name?",
+     "ja": "約20分です。お名前を教えてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to join the yoga class on Wednesday.",
+     "ja": "水曜日のヨガクラスに参加したいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. It starts at 7:00. Please bring your own mat.",
+     "ja": "かしこまりました。7時開始です。ご自分のマットを持ってきてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you hear that the cafe is closing next month?",
+     "ja": "あのカフェが来月閉まるって聞いた？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Really? That's too bad. I love their cakes.",
+     "ja": "本当？残念。そこのケーキが大好きなのに。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you usually get your news?",
+     "ja": "普段どうやってニュースを得てる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I listen to the radio while I'm driving.",
+     "ja": "運転しながらラジオを聞いている。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The children are very quiet. What are they doing?",
+     "ja": "子どもたちがとても静か。何をしているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "They're drawing pictures for grandma's birthday.",
+     "ja": "おばあちゃんの誕生日の絵を描いている。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is it possible to change my seat to the front?",
+     "ja": "前のほうの席に変更できますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let me check. Yes, there's one in the second row.",
+     "ja": "確認します。はい、2列目に1つあります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is your car making that noise?",
+     "ja": "どうしてあなたの車はあんな音がするの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I don't know. I'll take it to the garage tomorrow.",
+     "ja": "わからない。明日整備工場に持っていく。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We should buy a new rice cooker.",
+     "ja": "新しい炊飯器を買ったほうがいいね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's look at the electronics store this weekend.",
+     "ja": "今週末、家電店で見てみよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I have a meeting at 2:00. Can we talk later?",
+     "ja": "2時に会議がある。あとで話せる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. How about after 4:00?",
+     "ja": "いいよ。4時以降はどう？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you mind if I sit next to you?",
+     "ja": "あなたの隣に座ってもいい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Not at all. Let me move my coat.",
+     "ja": "もちろん。コートをどけるね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why are you putting so many clothes in the box?",
+     "ja": "どうしてそんなにたくさんの服を箱に入れているの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm giving them to a charity shop.",
+     "ja": "チャリティーショップに寄付するから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My computer keeps restarting by itself.",
+     "ja": "パソコンが勝手に何度も再起動する。"
+    },
+    {
+     "sp": "Mio",
+     "text": "It might be updating. Wait a few minutes.",
+     "ja": "アップデート中かも。数分待って。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My eyes get tired from looking at the screen.",
+     "ja": "画面を見ていると目が疲れる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Try resting your eyes for a minute every hour.",
+     "ja": "1時間ごとに1分目を休めてみて。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I bring my dog on the train?",
+     "ja": "犬を電車に乗せられますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Only if he's in a carrier bag.",
+     "ja": "キャリーバッグに入っていれば大丈夫です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was the food at the wedding?",
+     "ja": "結婚式の食事はどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Delicious. The dessert was my favorite part.",
+     "ja": "美味しかった。デザートが一番よかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The store will close in 10 minutes.",
+     "ja": "お店はあと10分で閉まります。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Then let's just buy the bread and go.",
+     "ja": "じゃあパンだけ買って行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to make an appointment with Dr. Sato.",
+     "ja": "佐藤先生の予約を取りたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "She's available on Thursday morning. Is that okay?",
+     "ja": "木曜日の午前中が空いています。よろしいですか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was the hotel you stayed at?",
+     "ja": "泊まったホテルはどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Clean and quiet and the breakfast was excellent.",
+     "ja": "清潔で静かで、朝食も素晴らしかった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What do you want to do for your birthday?",
+     "ja": "誕生日には何をしたい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Just a quiet dinner with my family.",
+     "ja": "家族と静かな夕食を。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a bus that goes directly to the hospital?",
+     "ja": "病院に直行するバスはありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, the number eight goes right to the front door.",
+     "ja": "はい、8番が玄関の目の前まで行きます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My sister is moving to a new apartment next week.",
+     "ja": "妹が来週新しいアパートに引っ越す。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Does she need any help carrying things?",
+     "ja": "荷物運びの手伝いは要る？"
+    },
+    {
+     "sp": "Ren",
+     "text": "The tea is too strong for me.",
+     "ja": "お茶が私には濃すぎる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Add some hot water. That will help.",
+     "ja": "お湯を足して。それでよくなるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long will the road construction last?",
+     "ja": "道路工事はどれくらい続くの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "They say it will finish by the end of the month.",
+     "ja": "今月末までに終わると言っている。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you tell me where I can buy a bus pass?",
+     "ja": "バスパスはどこで買えるか教えてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "At the ticket office in the bus terminal.",
+     "ja": "バスターミナルのチケット売り場で。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, does this shop sell batteries?",
+     "ja": "すみません、このお店では電池を売っていますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, they're next to the register.",
+     "ja": "はい、レジの隣にあります。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I want to go hiking, but I don't have good shoes.",
+     "ja": "ハイキングに行きたいけど、いい靴を持っていない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "You can borrow mine. We're the same size.",
+     "ja": "私のを貸すよ。同じサイズだから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Did you finish reading the book I lent you?",
+     "ja": "貸した本は読み終わった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, I couldn't stop reading. Thank you so much.",
+     "ja": "うん、読むのが止められなかった。ありがとう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you turn on the air conditioner?",
+     "ja": "エアコンをつけてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure. Is 26° all right?",
+     "ja": "いいよ。26度でいい？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why did you take the bus instead of driving?",
+     "ja": "どうして車じゃなくバスにしたの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Parking downtown is too expensive.",
+     "ja": "中心部の駐車料金が高すぎるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're going camping next month.",
+     "ja": "来月キャンプに行くんだ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Don't forget warm clothes. It gets cold at night in the mountains.",
+     "ja": "暖かい服を忘れないで。山は夜冷えるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is the entrance fee for the garden?",
+     "ja": "庭園の入園料はいくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "It's 500 yen for adults. Children are free.",
+     "ja": "大人は500円です。子どもは無料です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to the supermarket. Do we need anything?",
+     "ja": "スーパーに行くけど、何か要る？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Some eggs and a bottle of soy sauce, please.",
+     "ja": "卵と醤油を1本お願い。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, is this umbrella yours? It was under the bench.",
+     "ja": "すみません、この傘はあなたのですか？ベンチの下にありました。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Oh, yes. Thank you. I almost left it.",
+     "ja": "あ、はい。ありがとう。置いていくところだった。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you stay healthy with such a busy schedule?",
+     "ja": "そんなに忙しいのにどうやって健康を保ってるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I try to walk 30 minutes every day.",
+     "ja": "毎日30分歩くようにしている。"
+    },
+    {
+     "sp": "Ren",
+     "text": "The tickets for the play sold out in one day.",
+     "ja": "芝居のチケットが1日で売り切れた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "That's too bad. Maybe they'll add more shows.",
+     "ja": "残念。公演が追加されるかも。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to join the tennis club at the community center.",
+     "ja": "地域センターのテニスクラブに入りたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Great. You can sign up at the front desk.",
+     "ja": "いいですね。受付で申し込めます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can you show me where the restrooms are?",
+     "ja": "トイレがどこか教えてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Go down this hall and they're on the right.",
+     "ja": "この廊下を進むと右側にあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'm going to make curry. Is that okay with everyone?",
+     "ja": "カレーを作るつもり。みんな大丈夫？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sounds great. Not too spicy, please.",
+     "ja": "いいね。あまり辛くしないでね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We need to leave in 10 minutes.",
+     "ja": "あと10分で出ないと。"
+    },
+    {
+     "sp": "Mio",
+     "text": "I'm almost ready. I just need to find my keys.",
+     "ja": "もうすぐ準備できる。鍵を探すだけ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How was your first week at the new school?",
+     "ja": "新しい学校での最初の1週間はどうだった？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Good. Everyone has been very kind to me.",
+     "ja": "よかった。みんなとても親切。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How many eggs do we need for this recipe?",
+     "ja": "このレシピには卵がいくつ要る？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Three and a cup of milk.",
+     "ja": "3つと牛乳1カップ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is this the right way to the city hall?",
+     "ja": "市役所へはこの道で合ってる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "No, you need to go back and turn left at the bank.",
+     "ja": "ううん、戻って銀行のところで左に曲がって。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My grandfather still drives every day.",
+     "ja": "祖父は今も毎日運転している。"
+    },
+    {
+     "sp": "Mio",
+     "text": "How old is he now?",
+     "ja": "今何歳なの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "These pants are too long. Can you shorten them?",
+     "ja": "このズボンは長すぎる。短くできる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, they'll be ready by Friday afternoon.",
+     "ja": "うん、金曜の午後までにできるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Why is the river so crowded with people today?",
+     "ja": "今日はどうして川に人が大勢いるの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's a fireworks show there tonight.",
+     "ja": "今夜そこで花火大会があるから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's go to the hot spring for my mother's birthday.",
+     "ja": "母の誕生日に温泉に行こう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Great idea. I'll look for a hotel with a good view.",
+     "ja": "いい考え。眺めのいいホテルを探すよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, I'm looking for the train to the zoo.",
+     "ja": "すみません、動物園行きの電車を探しているのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take the blue line and get off at Zoo Park Station.",
+     "ja": "青い線に乗って、ズーパーク駅で降りてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How often do I need to water this plant?",
+     "ja": "この植物にはどれくらいの頻度で水をやればいい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Once a week is enough. It doesn't like too much water.",
+     "ja": "週に1回で十分。あまり水を好まないから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, when is the next tour in English?",
+     "ja": "すみません、英語のツアーは次はいつですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's one at 2:30. It's about an hour long.",
+     "ja": "2時30分にあります。約1時間です。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I didn't have time to make lunch this morning.",
+     "ja": "今朝は昼ごはんを作る時間がなかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's go to the noodle shop near the office.",
+     "ja": "職場の近くの麺のお店に行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you wake me up at 6:00 tomorrow?",
+     "ja": "明日6時に起こしてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Sure, but please set your alarm too.",
+     "ja": "いいよ。でも目覚ましもかけてね。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much longer until we get there?",
+     "ja": "着くまであとどれくらい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "About 20 minutes. Do you need to stop?",
+     "ja": "約20分。休憩が必要？"
+    },
+    {
+     "sp": "Ren",
+     "text": "My grandmother sent us a box of apples from her farm.",
+     "ja": "祖母が農園からリンゴを1箱送ってくれた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's make an apple pie this weekend.",
+     "ja": "今週末アップルパイを作ろう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "This is my first time cooking fish at home.",
+     "ja": "家で魚を料理するのは初めて。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Don't cook it too long or it'll get dry.",
+     "ja": "長く焼きすぎないで。乾いちゃうから。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a library card for visitors?",
+     "ja": "訪問者用の図書カードはありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, you can make one with your passport.",
+     "ja": "はい、パスポートで作れます。"
+    },
+    {
+     "sp": "Ren",
+     "text": "My coworker is leaving the company next month.",
+     "ja": "同僚が来月会社を辞める。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's have a small farewell party for her.",
+     "ja": "小さなお別れ会を開こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I can't find a parking space anywhere.",
+     "ja": "どこにも駐車スペースが見つからない。"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's a big parking lot behind the supermarket.",
+     "ja": "スーパーの裏に大きな駐車場があるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do you feel about working from home?",
+     "ja": "在宅勤務についてどう思う？"
+    },
+    {
+     "sp": "Mio",
+     "text": "I like it, but I miss talking with people.",
+     "ja": "気に入っているけど、人と話すのが恋しい。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, where can I return this rental car?",
+     "ja": "すみません、このレンタカーはどこに返せばいいですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Park it behind the station and leave the key at the counter.",
+     "ja": "駅の裏に停めて、カウンターに鍵を置いてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me, could I have some more water, please?",
+     "ja": "すみません、お水をもう少しいただけますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Certainly. I'll be right back with it.",
+     "ja": "かしこまりました。すぐお持ちします。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What should I wear to the dinner on Saturday?",
+     "ja": "土曜日の夕食には何を着ればいい？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Something nice, but you don't need a suit.",
+     "ja": "素敵な服でいいけど、スーツは要らないよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I heard the train fare is going up next year.",
+     "ja": "来年、電車の運賃が上がるそうだね。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, by about 10% I think.",
+     "ja": "うん、10%くらいだと思う。"
+    },
+    {
+     "sp": "Ren",
+     "text": "How do I get to the beach from the hotel?",
+     "ja": "ホテルからビーチへはどうやって行くの？"
+    },
+    {
+     "sp": "Mio",
+     "text": "There's a free shuttle bus every hour from the front entrance.",
+     "ja": "正面玄関から毎時無料シャトルバスが出ているよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Thank you for having us today. We had a great time.",
+     "ja": "今日は招いてくれてありがとう。とても楽しかった。"
+    },
+    {
+     "sp": "Mio",
+     "text": "We're glad you came. Please visit again soon.",
+     "ja": "来てくれて嬉しい。またぜひ来てください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "What time does your bus leave tomorrow?",
+     "ja": "あなたのバスは明日何時に出ますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Excuse me, does this bus stop at the airport?",
+     "ja": "すみません、このバスは空港に停まりますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "When is the next bus to Osaka?",
+     "ja": "大阪行きの次のバスはいつですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "When is the next train to Nagoya?",
+     "ja": "名古屋行きの次の電車はいつですか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How long does it take to walk to the station?",
+     "ja": "駅まで歩いてどれくらいかかりますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "How long does it take to walk to the park?",
+     "ja": "公園まで歩いてどれくらいかかりますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's go to the beach after lunch.",
+     "ja": "昼ごはんのあとビーチに行こう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's go to the park after dinner.",
+     "ja": "夕食のあと公園に行こう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like to send these flowers to my sister.",
+     "ja": "この花を妹に送りたいのですが。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can you send me the address of the hotel?",
+     "ja": "ホテルの住所を送ってくれる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Are you free for lunch on Friday?",
+     "ja": "金曜日の昼ごはん、空いてる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Are you free for dinner on Thursday?",
+     "ja": "木曜日の夕食、空いてる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is a ticket for the morning show?",
+     "ja": "午前のショーのチケットはいくらですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Excuse me, is there a pharmacy near the station?",
+     "ja": "すみません、駅の近くに薬局はありますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "What would you like to drink with your breakfast?",
+     "ja": "朝食と一緒に何を飲みますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Just iced tea, please. No sugar.",
+     "ja": "冷たいお茶をください。砂糖なしで。"
+    },
+    {
+     "sp": "Ren",
+     "text": "We're almost out of milk.",
+     "ja": "牛乳がもうすぐなくなる。"
+    },
+    {
+     "sp": "Mio",
+     "text": "We're almost out of eggs.",
+     "ja": "卵がもうすぐなくなる。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'll buy some on my way home from school.",
+     "ja": "学校の帰りに買ってくるよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Can I try on these shoes in a smaller size?",
+     "ja": "この靴の小さいサイズを試着できますか？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Can I change my appointment to Friday?",
+     "ja": "予約を金曜日に変更できますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Do you know a good place to buy a bag?",
+     "ja": "カバンを買ういいお店を知ってる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "There's a nice shop near the west exit of the station.",
+     "ja": "駅の西口の近くにいいお店があるよ。"
+    },
+    {
+     "sp": "Mio",
+     "text": "How many people are coming to the party?",
+     "ja": "パーティーには何人来るの？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is it okay to leave my car here overnight?",
+     "ja": "ここに車を一晩置いてもいいですか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "We should leave early to avoid the rain.",
+     "ja": "雨を避けるために早く出よう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Then let's meet at 7 tomorrow morning.",
+     "ja": "じゃあ明日の朝7時に会おう。"
+    },
+    {
+     "sp": "Mio",
+     "text": "How do you usually spend your holidays?",
+     "ja": "休みの日は普段どう過ごしてる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you tell me how to get to the station?",
+     "ja": "駅への行き方を教えてくれますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Take the number three bus and get off at the second stop.",
+     "ja": "3番のバスに乗って、2つ目の停留所で降りてください。"
+    },
+    {
+     "sp": "Ren",
+     "text": "I'd like a room for three nights, please.",
+     "ja": "3泊の部屋をお願いします。"
+    },
+    {
+     "sp": "Mio",
+     "text": "We have a twin room with a view of the sea.",
+     "ja": "海の見えるツインルームがありますよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you have any rooms available next weekend?",
+     "ja": "来週末、空いている部屋はありますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "How often do you call your sister?",
+     "ja": "妹にはどれくらいの頻度で電話する？"
+    },
+    {
+     "sp": "Ren",
+     "text": "About twice a week, usually on Sunday evenings.",
+     "ja": "週に2回くらい。たいてい日曜の夜。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Could you show me how to use this printer?",
+     "ja": "このプリンターの使い方を教えてくれる？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Is there a place to leave our luggage at the airport?",
+     "ja": "空港に荷物を預ける場所はある？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Yes, there are lockers near the north exit.",
+     "ja": "うん、北口の近くにロッカーがあるよ。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Who's going to pick up the kids tomorrow?",
+     "ja": "明日は誰が子どもたちを迎えに行く？"
+    },
+    {
+     "sp": "Mio",
+     "text": "What did the doctor say about your back?",
+     "ja": "背中についてお医者さんは何て言ってた？"
+    },
+    {
+     "sp": "Ren",
+     "text": "She told me to rest it for one week.",
+     "ja": "1週間安静にするように言われた。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's plant some flowers in the garden this year.",
+     "ja": "今年は庭に花を植えよう。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Please fill out this form and show me your passport.",
+     "ja": "この用紙に記入して、パスポートを見せてください。"
+    },
+    {
+     "sp": "Mio",
+     "text": "Are you going to the company party next Saturday?",
+     "ja": "来週の土曜日の会社のパーティーに行く？"
+    },
+    {
+     "sp": "Ren",
+     "text": "Excuse me. How often does the train come?",
+     "ja": "すみません。電車はどれくらいの頻度で来ますか？"
+    },
+    {
+     "sp": "Mio",
+     "text": "Every 20 minutes during the day.",
+     "ja": "日中は20分ごとです。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Could you lower the volume on the radio?",
+     "ja": "ラジオの音量を下げてくれる？"
+    },
+    {
+     "sp": "Mio",
+     "text": "My bus was delayed for 30 minutes this morning.",
+     "ja": "今朝、バスが30分遅れた。"
+    },
+    {
+     "sp": "Ren",
+     "text": "Do you think it will snow this afternoon?",
+     "ja": "午後は雪が降ると思う？"
+    }
+   ]
+  },
+  {
+   "id": "en12",
+   "lang": "en",
+   "langName": "英語",
+   "title": "第12回 カフェで",
+   "scene": "カフェ",
+   "delivered": "2026-12-14",
+   "audio": null,
+   "lines": [
+    {
+     "sp": "Ren",
+     "text": "Good morning! Today, we are at the cafe.",
+     "ja": "おはよう！今日はカフェにいます。",
+     "gloss": [
+      {
+       "t": "Good",
+       "r": "",
+       "ja": "良い"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "morning",
+       "r": "",
+       "ja": "朝"
+      },
+      {
+       "t": "!",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "Today",
+       "r": "",
+       "ja": "今日"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "we",
+       "r": "",
+       "ja": "私たちは"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "are",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "at",
+       "r": "",
+       "ja": "〜に"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "the",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cafe",
+       "r": "",
+       "ja": "カフェ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "Good morning! I see cake.",
+     "ja": "おはよう！ケーキが見えます。",
+     "gloss": [
+      {
+       "t": "Good",
+       "r": "",
+       "ja": "良い"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "morning",
+       "r": "",
+       "ja": "朝"
+      },
+      {
+       "t": "!",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "I",
+       "r": "",
+       "ja": "私は"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "see",
+       "r": "",
+       "ja": "見えます"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "I like cake.",
+     "ja": "ケーキが好きです。",
+     "gloss": [
+      {
+       "t": "I",
+       "r": "",
+       "ja": "私は"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "like",
+       "r": "",
+       "ja": "好きです"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "Me too. I like cake.",
+     "ja": "私も。ケーキが好きです。",
+     "gloss": [
+      {
+       "t": "Me",
+       "r": "",
+       "ja": "私"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "too",
+       "r": "",
+       "ja": "も"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "I",
+       "r": "",
+       "ja": "私は"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "like",
+       "r": "",
+       "ja": "好きです"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Look, this is coffee.",
+     "ja": "見て、これがコーヒーです。",
+     "gloss": [
+      {
+       "t": "Look",
+       "r": "",
+       "ja": "見て"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "this",
+       "r": "",
+       "ja": "これ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "How much is the coffee?",
+     "ja": "コーヒーはいくらですか。",
+     "gloss": [
+      {
+       "t": "How",
+       "r": "",
+       "ja": "どのように"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "much",
+       "r": "",
+       "ja": "いくら"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "the",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": "?",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "It is three hundred yen.",
+     "ja": "300円です。",
+     "gloss": [
+      {
+       "t": "It",
+       "r": "",
+       "ja": "それ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "three",
+       "r": "",
+       "ja": "3"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "hundred",
+       "r": "",
+       "ja": "百"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "yen",
+       "r": "",
+       "ja": "円"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "One coffee, please.",
+     "ja": "コーヒーを1つください。",
+     "gloss": [
+      {
+       "t": "One",
+       "r": "",
+       "ja": "1つ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "please",
+       "r": "",
+       "ja": "ください"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Here you are.",
+     "ja": "はい、どうぞ。",
+     "gloss": [
+      {
+       "t": "Here",
+       "r": "",
+       "ja": "はい"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "you",
+       "r": "",
+       "ja": "あなた"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "are",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "Thank you! This cafe is nice.",
+     "ja": "ありがとう！このカフェは素敵です。",
+     "gloss": [
+      {
+       "t": "Thank",
+       "r": "",
+       "ja": "ありがとう"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "you",
+       "r": "",
+       "ja": "あなた"
+      },
+      {
+       "t": "!",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "This",
+       "r": "",
+       "ja": "この"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cafe",
+       "r": "",
+       "ja": "カフェ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "nice",
+       "r": "",
+       "ja": "素敵"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "The coffee is hot.",
+     "ja": "コーヒーは熱いです。",
+     "gloss": [
+      {
+       "t": "The",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "hot",
+       "r": "",
+       "ja": "熱い"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "This cake is sweet.",
+     "ja": "このケーキは甘いです。",
+     "gloss": [
+      {
+       "t": "This",
+       "r": "",
+       "ja": "この"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "sweet",
+       "r": "",
+       "ja": "甘い"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Let's eat cake.",
+     "ja": "ケーキを食べましょう。",
+     "gloss": [
+      {
+       "t": "Let's",
+       "r": "",
+       "ja": "〜ましょう"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "eat",
+       "r": "",
+       "ja": "食べる"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "Let's drink coffee.",
+     "ja": "コーヒーを飲みましょう。",
+     "gloss": [
+      {
+       "t": "Let's",
+       "r": "",
+       "ja": "〜ましょう"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "drink",
+       "r": "",
+       "ja": "飲む"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Now, let's practice.",
+     "ja": "さあ、練習しましょう。",
+     "gloss": [
+      {
+       "t": "Now",
+       "r": "",
+       "ja": "さあ"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "let's",
+       "r": "",
+       "ja": "〜しましょう"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "practice",
+       "r": "",
+       "ja": "練習"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "I like cake.",
+     "ja": "ケーキが好きです。",
+     "gloss": [
+      {
+       "t": "I",
+       "r": "",
+       "ja": "私は"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "like",
+       "r": "",
+       "ja": "好きです"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cake",
+       "r": "",
+       "ja": "ケーキ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "How much is the coffee?",
+     "ja": "コーヒーはいくらですか。",
+     "gloss": [
+      {
+       "t": "How",
+       "r": "",
+       "ja": "どのように"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "much",
+       "r": "",
+       "ja": "いくら"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "the",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": "?",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "One coffee, please.",
+     "ja": "コーヒーを1つください。",
+     "gloss": [
+      {
+       "t": "One",
+       "r": "",
+       "ja": "1つ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "please",
+       "r": "",
+       "ja": "ください"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Very good. Now a small test.",
+     "ja": "とてもいいですね。さあ、小さなテストです。",
+     "gloss": [
+      {
+       "t": "Very",
+       "r": "",
+       "ja": "とても"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "good",
+       "r": "",
+       "ja": "いい"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "Now",
+       "r": "",
+       "ja": "さあ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "a",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "small",
+       "r": "",
+       "ja": "小さな"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "test",
+       "r": "",
+       "ja": "テスト"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "You are at the cafe. You want coffee. What do you say?",
+     "ja": "カフェにいます。コーヒーが欲しいです。何と言いますか。",
+     "gloss": [
+      {
+       "t": "You",
+       "r": "",
+       "ja": "あなた"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "are",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "at",
+       "r": "",
+       "ja": "〜に"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "the",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "cafe",
+       "r": "",
+       "ja": "カフェ"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "You",
+       "r": "",
+       "ja": "あなた"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "want",
+       "r": "",
+       "ja": "欲しい"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "What",
+       "r": "",
+       "ja": "何"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "do",
+       "r": "",
+       "ja": "する"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "you",
+       "r": "",
+       "ja": "あなた"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "say",
+       "r": "",
+       "ja": "言います"
+      },
+      {
+       "t": "?",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "The answer is: One coffee, please.",
+     "ja": "答えは「コーヒーを1つください」です。",
+     "gloss": [
+      {
+       "t": "The",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "answer",
+       "r": "",
+       "ja": "答え"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": ":",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "One",
+       "r": "",
+       "ja": "1つ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "coffee",
+       "r": "",
+       "ja": "コーヒー"
+      },
+      {
+       "t": ",",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "please",
+       "r": "",
+       "ja": "ください"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Mio",
+     "text": "I said it!",
+     "ja": "言えました！",
+     "gloss": [
+      {
+       "t": "I",
+       "r": "",
+       "ja": "私は"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "said",
+       "r": "",
+       "ja": "言えた"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "it",
+       "r": "",
+       "ja": "それ"
+      },
+      {
+       "t": "!",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "Next time is next Monday morning.",
+     "ja": "次回は来週の月曜の朝です。",
+     "gloss": [
+      {
+       "t": "Next",
+       "r": "",
+       "ja": "次"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "time",
+       "r": "",
+       "ja": "回"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "is",
+       "r": "",
+       "ja": "〜です"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "next",
+       "r": "",
+       "ja": "来週の"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "Monday",
+       "r": "",
+       "ja": "月曜日"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "morning",
+       "r": "",
+       "ja": "朝"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    },
+    {
+     "sp": "Ren",
+     "text": "We will go to the park.",
+     "ja": "公園に行きます。",
+     "gloss": [
+      {
+       "t": "We",
+       "r": "",
+       "ja": "私たちは"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "will",
+       "r": "",
+       "ja": "〜します"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "go",
+       "r": "",
+       "ja": "行く"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "to",
+       "r": "",
+       "ja": "〜へ"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "the",
+       "r": "",
+       "ja": "その"
+      },
+      {
+       "t": " ",
+       "r": "",
+       "ja": ""
+      },
+      {
+       "t": "park",
+       "r": "",
+       "ja": "公園"
+      },
+      {
+       "t": ".",
+       "r": "",
+       "ja": ""
+      }
+     ]
+    }
+   ]
   }
  ]
 };
